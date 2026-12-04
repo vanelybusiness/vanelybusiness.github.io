@@ -52,11 +52,13 @@ nav .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px
 nav ul{display:flex;gap:4px;list-style:none;margin:0;padding:0;flex-wrap:wrap}
 nav ul a{display:block;padding:10px 12px;border-radius:999px;text-decoration:none;font-size:15px;color:var(--mute)}
 nav ul a:hover{color:var(--ink);background:var(--card)}
-@media(max-width:600px){nav ul li:not(:last-child){display:none}}
+.mcta{display:none}
+@media(max-width:600px){html{scroll-padding-top:116px}nav .wrap{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;gap:8px 12px;min-height:0;padding:10px 0}.mcta{display:inline-flex;align-items:center;min-height:40px;padding:0 16px;border-radius:999px;background:var(--ink);color:var(--bg);font-weight:600;font-size:14px;text-decoration:none}nav ul{grid-column:1/-1;flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;gap:6px;margin:0 -16px;padding:2px 16px}nav ul::-webkit-scrollbar{display:none}nav ul li{flex:none}nav ul li:last-child{display:none}nav ul a{padding:8px 13px;font-size:14px;white-space:nowrap;background:var(--card);border:1px solid var(--line);color:var(--ink)}}
 </style>
 <nav aria-label="Main">
   <div class="wrap">
     <a class="mark" href="#top"><i aria-hidden="true"></i>Vanely Garcia Campos</a>
+    <a class="mcta" href="#contact">Contact</a>
     <ul>
       <li><a href="#services">Services</a></li>
       <li><a href="#work">Spec work</a></li>
@@ -98,10 +100,10 @@ nav ul a:hover{color:var(--ink);background:var(--card)}
 .notes .note:nth-child(even){transform:rotate(1.1deg)}
 .notes .note:hover{transform:rotate(0) translateY(-3px)}
 .scribble{font-size:22px;color:var(--on);display:flex;align-items:center;gap:6px;padding-left:6px}
-.scribble svg{width:42px;height:28px;flex:none;stroke:var(--on);fill:none;stroke-width:2;stroke-linecap:round}
+.scribble svg{width:72px;height:28px;flex:none;stroke:var(--on);fill:none;stroke-width:2;stroke-linecap:round}
 .notes.l{padding-bottom:40px}.notes.r{padding-bottom:40px}
 @media(max-width:900px){.hero .top{grid-template-columns:1fr;align-items:start}.stage{grid-template-columns:minmax(0,1fr) 270px;grid-template-areas:"l p" "r p";align-items:start;row-gap:14px}.notes.l{grid-area:l;padding-bottom:0}.notes.r{grid-area:r;padding-bottom:28px}.phone{grid-area:p;align-self:end}}
-@media(max-width:600px){.stage{grid-template-columns:1fr;grid-template-areas:none;justify-items:center}.notes.l,.notes.r,.phone{grid-area:auto}.notes.r{order:3}.phone{width:min(290px,100%)}.notes{width:100%}.notes.l{order:2;padding-bottom:0}.phone{order:1}}
+@media(max-width:600px){.stage{grid-template-columns:1fr;grid-template-areas:none;justify-items:center}.notes.l,.notes.r,.phone{grid-area:auto}.scribble svg{width:42px;transform:rotate(-90deg)}.notes.r{order:3}.phone{width:min(290px,100%)}.notes{width:100%}.notes.l{order:2;padding-bottom:0}.phone{order:1}}
 </style>
 <header class="band hero" id="top">
   <div class="wrap">
@@ -124,7 +126,6 @@ nav ul a:hover{color:var(--ink);background:var(--card)}
       <div class="notes l">
         <div class="note"><b>Before</b><p><s>Transaction initiated. Funds will be debited pending settlement.</s></p></div>
         <div class="note good"><b>After</b><p>Sending now. It leaves your account today and lands with Maya by tomorrow.</p></div>
-        <div class="scribble hand" aria-hidden="true">same facts, less stress<svg viewBox="0 0 42 28"><path d="M2 6c12-4 26 0 34 14"/><path d="M28 18l8 3 1-9"/></svg></div>
       </div>
       <div class="phone" aria-hidden="true">
         <div class="sb"><span>9:41</span><span>●●● ▮</span></div>
